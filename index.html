@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <link rel="stylesheet" href="assets/styles/index.css">
+    <title>Jirah</title>
+</head>
+<body>
+    <div class="container">
+        <div class="uploaderBox">
+            <div class="title showBorder">
+                <h1>Jirah</h1>
+            </div>
+           
+            <!-- Catergory drop down menu -->
+            <div class="widget showBorder">
+                <label for="cat-select">Choose your Category:</label>
+                <select name="cat" id="cat-select">
+                    <option value="">--Please choose an option--</option>
+                    <option value="indoorSignage">Indoor Signages</option>
+                    <option value="digitalAdCreatives">Digital Ad Creatives</option>
+                    <option value="brandIdentity">Brand Identity</option>
+                    <option value="tshirtDesign">T-Shirt Design</option>
+                    <option value="bookCover">Book Cover</option>
+                    <option value="productPromotional">Product Promotional</option>
+                    <option value="eventMaterials">Event Materials</option>
+                    <option value="gouachePaintings">Gouache Paintings</option>
+                    <option value="acrylicPainting">Acrylic Painting</option>
+                    <option value="watercolorPainting">Watercolor Painting</option>
+                </select>
+            </div>
+            
+            <label for="file-upload" class="widget custom-file-upload">
+                <input id="file-upload" type="file" autocomplete="off" multiple /> 
+                <div class="widget dropFile">
+                    <div class="dropFileLabel">
+                        <p>Drop your files here or click to upload.</p>
+                        <p id="fileSelected"></p>
+                    </div> 
+                </div>
+            </label> 
+            <div class="widget">
+                <button id="uploadFiles">Upload Files</button>
+            </div>
+        </div>
+    </div>
+    <script src="assets/scripts/index.js"></script>
+</body>
+</html>

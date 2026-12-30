@@ -1,0 +1,114 @@
+:root{
+    --primary-color: #3498db;
+    --secondary-color: #2ecc71;
+    --background-color: #f0f0f0;
+    --text-color: #333;
+    --error: #e74c3c;
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body{
+    height: 100%;
+    width: 100%;
+    font-family: 'Poppins', sans-serif;
+    background-color: var(--background-color);
+    color: var(--text-color);
+}
+
+/* .showBorder{
+    border: 1px solid var(--error);
+} */
+
+.container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+}
+
+.uploaderBox{
+    width: 400px;
+    background-color: #f0f0f0;
+    padding: 10px;
+    border-radius: 10px;
+    box-shadow: rgba(99, 99, 99, 0.2) 0px 2px 8px 0px;
+}
+
+.title{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.dropFile{
+    width: 100%;
+    height: 200px;
+    border: 2px dashed var(--primary-color);
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer; 
+}
+
+.widget #file-upload{
+    display: none;
+}
+
+.widget input{
+    width: 100%;
+    padding: 10px;
+    margin-top: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.dropFile:hover{
+    background-color: rgba(52, 152, 219, 0.1);
+}
+
+.dropFile:active{
+    background-color: rgba(52, 152, 219, 0.2);
+}
+
+.widget{
+    margin-top: 10px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+
+.widget button{
+    width: 100%;
+    padding: 10px;
+    background-color: var(--primary-color);
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.widget button:hover{
+    background-color: var(--secondary-color);
+}
+
+.widget button:active{
+    background-color: rgba(46, 204, 113, 0.8);
+}
+
+.dropFileLabel{
+    text-align: center; 
+}
+
+#fileSelected{
+    color: var(--primary-color);
+}
+
+#errormessage{
+    color: var(--error);
+    display: none;
+}

@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <link rel="stylesheet" href="assets/styles/index.css">
+    <title>Jirah</title>
+</head>
+<body>
+    <div class="container">
+        <div class="uploaderBox">
+            <div class="title showBorder">
+                <h1>Login</h1>
+            </div>
+            <div class="widget">
+                <label for="email">Email:</label>
+                <input type="email" id="email" autocomplete="off" required>
+            </div>
+            <div class="widget">
+                <label for="password">Password:</label>
+                <input type="password" id="password" autocomplete="off" required>
+                <p class="widget" id="errormessage">Invalid email or password</p>
+            </div>
+            <div class="widget">
+                <button id="loginButton">Login</button>
+            </div>
+        </div>
+    </div>
+    <script src="assets/scripts/login.js"></script>
+</body>
+</html>
